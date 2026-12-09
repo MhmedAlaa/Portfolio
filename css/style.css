@@ -965,7 +965,7 @@ html[dir="rtl"] .expertise-card ul li::before {
   flex-wrap: wrap;
   align-items: center;
   width: 100%;
-  gap: 8px;
+  gap: 6px;
   margin-bottom: 10px;
 }
 
@@ -973,12 +973,13 @@ html[dir="rtl"] .expertise-card ul li::before {
   margin-inline-start: auto;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  font-size: 0.74rem;
+  gap: 4px;
+  font-size: 0.7rem;
   font-weight: 700;
-  padding: 4px 10px;
+  padding: 3px 8px;
   border-radius: var(--radius-full);
   white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .badge-country--ksa {
@@ -1038,21 +1039,23 @@ html[dir="rtl"] .projects-search-input {
 }
 
 .badge-type {
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 3px 8px;
   border-radius: var(--radius-full);
   background: rgba(14, 165, 233, 0.1);
   color: var(--accent-cyan);
+  white-space: nowrap;
 }
 
 .badge-role {
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   font-weight: 600;
-  padding: 4px 10px;
+  padding: 3px 8px;
   border-radius: var(--radius-full);
   background: rgba(20, 184, 166, 0.1);
   color: var(--accent-teal);
+  white-space: nowrap;
 }
 
 .project-title {
@@ -1225,6 +1228,7 @@ html[dir="rtl"] .timeline-badge {
 .timeline-card h3 {
   font-size: 1.15rem;
   margin-bottom: 4px;
+  padding-inline-end: 84px;
 }
 
 .timeline-card h4 {
@@ -1790,6 +1794,10 @@ html[dir="rtl"] .lightbox-close {
     position: static;
     display: inline-block;
     margin-bottom: 8px;
+  }
+
+  .timeline-card h3 {
+    padding-inline-end: 0;
   }
 
   .contact-actions {
