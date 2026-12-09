@@ -25,7 +25,7 @@ const translations = {
     menuTitle: "Navigation Menu",
     
     // Hero Section
-    heroBadge: "Construction Engineer | Cost Estimation, Tendering & BIM | 6+ Years Experience",
+    heroBadge: "Construction Engineer | Cost Estimation, Tendering & BIM | 7+ Years Experience",
     heroName: "Mohamed Alaa Saleh",
     heroRole: "Construction Engineer | Tendering, Cost Estimation & BIM Coordination",
     heroDesc: "Delivering Cost-Optimized, BIM-Integrated Engineering Solutions across Saudi Arabia & Egypt. Specialist in government tendering via Etimad, high-accuracy BOQ validation, clash detection, and value engineering.",
@@ -41,7 +41,7 @@ const translations = {
     // About Section
     aboutTag: "Profile Overview",
     aboutTitle: "About Me",
-    aboutP1: "Construction Engineer with <strong>6+ years of professional experience</strong> across residential, commercial, industrial, healthcare, and governmental projects in Saudi Arabia and Egypt. Specialized in <strong>cost estimation, government tendering via Etimad, quantity surveying, and technical office operations</strong>, complemented by deep expertise in <strong>BIM coordination, project planning, and value engineering</strong>.",
+    aboutP1: "Construction Engineer with <strong>7+ years of professional experience</strong> across residential, commercial, industrial, healthcare, and governmental projects in Saudi Arabia and Egypt. Specialized in <strong>cost estimation, government tendering via Etimad, quantity surveying, and technical office operations</strong>, complemented by deep expertise in <strong>BIM coordination, project planning, and value engineering</strong>.",
     aboutP2: "Contributed to <strong>tripling the company's business volume (3x)</strong>, with continued momentum as <strong>250+ submitted tenders</strong> remain under evaluation awaiting award decisions. Known for delivering <strong>97% BOQ accuracy</strong>, achieving zero concrete execution waste, resolving multidisciplinary spatial clashes prior to execution, and providing senior management reliable financial and technical decision support.",
     aboutP3: "Contributed to the company's <strong>digital transformation</strong> by launching practical applications that strengthen site execution control and support data-driven pricing decisions through market studies and analysis of historical government projects.",
     highlightsTitle: "Core Achievements at a Glance",
@@ -238,7 +238,7 @@ const translations = {
     menuTitle: "قائمة التنقل",
 
     // Hero Section
-    heroBadge: "مهندس إنشاءات | عطاءات وتسعير ومكتب فني وتنسيق BIM | خبرة +6 سنوات",
+    heroBadge: "مهندس إنشاءات | عطاءات وتسعير ومكتب فني وتنسيق BIM | خبرة +7 سنوات",
     heroName: "م. محمد علاء صالح",
     heroRole: "مهندس إنشاءات | عطاءات وتسعير ومكتب فني وتنسيق BIM",
     heroDesc: "تقديم حلول هندسية متكاملة وموفرة للتكاليف عبر نمذجة معلومات البناء (BIM) للمشاريع الكبرى في المملكة العربية السعودية ومصر. متخصص في إعداد العطاءات الحكومية عبر منصة اعتماد، تدقيق جداول الكميات (BOQ)، حل التعارضات، والهندسة القيمية.",
@@ -254,7 +254,7 @@ const translations = {
     // About Section
     aboutTag: "نبذة تعريفية",
     aboutTitle: "عن المهندس محمد علاء",
-    aboutP1: "مهندس إنشاءات بخبرة عملية تتجاوز <strong>6 سنوات</strong> في إدارة عمليات المكتب الفني، إعداد العطاءات والمنافسات الحكومية، تقدير التكاليف، وتنسيق الـ BIM بالمملكة العربية السعودية ومصر عبر مشروعات سكنية، تجارية، صناعية، طبية، وحكومية. متخصص في <strong>إعداد العروض الفنية والمالية، تدقيق جداول الكميات (BOQ)، وإدارة المفاوضات وتطبيق حلول الهندسة القيمية</strong>.",
+    aboutP1: "مهندس إنشاءات بخبرة عملية تتجاوز <strong>7 سنوات</strong> في إدارة عمليات المكتب الفني، إعداد العطاءات والمنافسات الحكومية، تقدير التكاليف، وتنسيق الـ BIM بالمملكة العربية السعودية ومصر عبر مشروعات سكنية، تجارية، صناعية، طبية، وحكومية. متخصص في <strong>إعداد العروض الفنية والمالية، تدقيق جداول الكميات (BOQ)، وإدارة المفاوضات وتطبيق حلول الهندسة القيمية</strong>.",
     aboutP2: "ساهمت في <strong>مضاعفة حجم أعمال الشركة 3 أضعاف (3x)</strong>، ولا يزال النمو في ازدياد مستمر حيث توجد <strong>أكثر من 250 منافسة تم تقديمها ولم يتم البت فيها بعد</strong>. متميز في رفع دقة حصر الكميات إلى <strong>97%</strong>، وتصفير الهدر الخرساني، وتنسيق وحل التعارضات الفراغية قبل التنفيذ الميداني، وتقديم رؤى مالية وتقنية موثوقة للإدارة العليا.",
     aboutP3: "ساهمت في <strong>التحول الرقمي</strong> للشركة حيث تمكنت من إطلاق تطبيقات عملية تساعد في السيطرة على مواقع التنفيذ ومتابعتها، ودعم اتخاذ القرارات التسعيرية عن طريق دراسة السوق وتحليل المشاريع السابقة للجهات الحكومية.",
     highlightsTitle: "أبرز المحطات والإنجازات بالأرقام",
