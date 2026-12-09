@@ -1,0 +1,68 @@
+[
+  {
+    "title": {
+      "ar": "نمذجة وتنسيق الهيكل الإنشائي 3D وتفاصيل التسليح — نيو جيزة",
+      "en": "New Giza 3D Structural BIM Model & Rebar Detailing"
+    },
+    "description": {
+      "ar": "نموذج Revit إنشائي متكامل مع لوحات الورشة التنفيذية وتفريد حديد التسليح (Shop Drawings) لـ 37 تاون هاوس و11 فيلا.",
+      "en": "Revit structural 3D model and reinforcement shop drawings for 37 townhouses and 11 special-design villas (ECG / GEC)."
+    },
+    "thumb": "assets/images/bim_ng_struct_3d.jpg"
+  },
+  {
+    "title": {
+      "ar": "لوحات تسليح البلاطات والكمرات التنفيذية — نيو جيزة",
+      "en": "Reinforced Concrete Slab Shop Drawing — New Giza"
+    },
+    "description": {
+      "ar": "لوحة ورشة تنفيذية لتسليح البلاطات (TV-07-O) مستخرجة مباشرة من نموذج الـ BIM مع جداول التفريد والأطوال.",
+      "en": "Structural reinforcement shop drawing (TV-07-O) extracted directly from the Revit BIM model with full bar-bending schedules."
+    },
+    "thumb": "assets/images/bim_ng_rebar_sheet.jpg"
+  },
+  {
+    "title": {
+      "ar": "النمذجة المعمارية ثلاثية الأبعاد والواجهات — نيو جيزة",
+      "en": "New Giza 3D Architectural BIM & Facade Modeling"
+    },
+    "description": {
+      "ar": "نموذج معماري دقيق LOD 350 للواجهات الأمامية والخلفية والتفاصيل المعمارية والحجرية لفلل نيو جيزة.",
+      "en": "High-precision LOD 350 architectural Revit model with 3D front, rear, and side facade elevation views."
+    },
+    "thumb": "assets/images/bim_ng_arch_3d.jpg"
+  },
+  {
+    "title": {
+      "ar": "التفاصيل التنفيذية للواجهات والـ Louvers المعمارية — نيو جيزة",
+      "en": "Architectural Wall-Mounted Louvers Shop Drawing"
+    },
+    "description": {
+      "ar": "لوحة تفاصيل تنفيذية للـ Aluminum Louvers والكسوات المعمارية بمقاطع 3D ومناسيب التثبيت (RW-10).",
+      "en": "Detailed architectural shop drawing for wall-mounted aluminum louvers with 3D isometric sections and fixing elevations (RW-10)."
+    },
+    "thumb": "assets/images/bim_ng_louvers_sheet.jpg"
+  },
+  {
+    "title": {
+      "ar": "نمذجة وتنسيق شبكات التغذية والميكانيكا (MEP) — نيو جيزة",
+      "en": "New Giza 3D MEP Water Supply Coordination"
+    },
+    "description": {
+      "ar": "نموذج 3D متكامل لشبكات التغذية بالمياه ولوحات التنفيذ والتنسيق الكهروميكانيكي خالٍ من التعارضات.",
+      "en": "3D MEP water supply piping model and clash-free ground floor shop drawing coordination (RW-10)."
+    },
+    "thumb": "assets/images/bim_ng_mep_3d.jpg"
+  },
+  {
+    "title": {
+      "ar": "لوحة شبكات الصرف الصحي والـ MEP التنفيذية — نيو جيزة",
+      "en": "MEP Drainage System Shop Drawing — New Giza"
+    },
+    "description": {
+      "ar": "لوحة ورشة تنفيذية لشبكات الصرف الصحي الأرضية (RW-10) بالمناسيب والميول وجداول الرموز المعتمدة.",
+      "en": "Ground floor MEP drainage shop drawing (RW-10) extracted from the BIM model with full invert levels and legend schedules."
+    },
+    "thumb": "assets/images/bim_ng_mep_drainage.jpg"
+  }
+]
